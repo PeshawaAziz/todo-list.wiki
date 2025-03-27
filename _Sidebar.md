@@ -1,0 +1,3 @@
+* گزارش‌کار پروژۀ عید
+> [قدم اول](https://github.com/PeshawaAziz/todo-list/wiki/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%82%D8%AF%D9%85-%D8%A7%D9%88%D9%84)
+> [قدم دوم](https://github.com/PeshawaAziz/todo-list/wiki/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%82%D8%AF%D9%85-%D8%AF%D9%88%D9%85)
